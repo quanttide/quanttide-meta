@@ -49,9 +49,6 @@
 [submodule "docs/tutorial"]
 	path = docs/tutorial
 	url = https://github.com/quanttide/quanttide-tutorial-of-meta-engineering.git
-[submodule "apps/qtcloud"]
-	path = apps/qtcloud
-	url = https://github.com/quanttide/qtcloud.git
 [submodule "apps/qtcloud-meta"]
 	path = apps/qtcloud-meta
 	url = https://github.com/quanttide/qtcloud-meta.git
